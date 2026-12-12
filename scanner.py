@@ -6,7 +6,7 @@ KEY = os.environ.get("TWELVE_KEY", "")
 TG_TOKEN = os.environ.get("TG_TOKEN", "")
 TG_CHAT = os.environ.get("TG_CHAT", "")
 
-PAIRS = ["BTC/USD", "XAU/USD", "JP225"]   # edit this list
+PAIRS = ["BTC/USD", "XAU/USD"]   # edit this list
 TFS = ["15min", "1h"]                      # 5min, 15min, 1h, 4h
 USE_TREND = True                           # only signal with the higher timeframe trend
 HTF = {"5min": "15min", "15min": "1h", "1h": "4h", "4h": "1day"}
